@@ -4,7 +4,7 @@ schema_version: 1
 dataset:
   name: "demografia_imprese"
   source_id: "dataciviclab_composite"
-  tags: [imprese, economia, ateco, demografia-impresa, compose, bilancio, specializzazione]
+  tags: [economia, imprese, ateco, demografia-impresa, compose, bilancio, specializzazione]
   category: economia
   description: "Demografia d'impresa: bilancio mensile, composizione settoriale e specializzazione Marche vs Italia"
   years: [2026]
@@ -53,15 +53,19 @@ mart:
     table_rules:
       mart_bilancio_mensile:
         required_columns: [data, ateco, stock, iscrizioni, cessazioni, netto, netto_pct_stock]
+        primary_key: [data, ateco]
         min_rows: 100
       mart_composizione_ateco:
         required_columns: [data, territorio, territorio_tipo, ateco, imprese, totale, share_pct]
+        primary_key: [data, territorio, territorio_tipo, ateco]
         min_rows: 100
       mart_specializzazione:
         required_columns: [data, ateco, stock_marche, stock_italia, share_marche_pct, share_italia_pct, rca]
+        primary_key: [data, ateco]
         min_rows: 10
       mart_codici_anomali:
         required_columns: [data, ateco, stock, variazione_pct, classe_ateco]
+        primary_key: [data, ateco]
         min_rows: 10
 
 validation:

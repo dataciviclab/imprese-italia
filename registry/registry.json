@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "imprese-italia",
   "source_repo": "dataciviclab/imprese-italia",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-15",
   "gcs": {
     "clean": "year",
     "prefix": "imprese-italia/"
@@ -11,10 +11,11 @@
     {
       "slug": "camcom_cancellazioni",
       "name": "Camcom Cancellazioni",
+      "description": "Cessazioni di imprese dal Registro delle Imprese: una riga per territorio, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche.",
       "source_id": "camcom-marche",
       "tags": [
-        "imprese",
         "economia",
+        "imprese",
         "ateco",
         "cancellazioni",
         "camcom",
@@ -56,7 +57,7 @@
         "camcom_cancellazioni__mart_serie_italia_ateco"
       ],
       "last_run": {
-        "at": "2026-12-02T00:49:12.059874+00:00",
+        "at": "2026-12-15T20:18:40.888525+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -64,10 +65,11 @@
     {
       "slug": "camcom_iscrizioni",
       "name": "Camcom Iscrizioni",
+      "description": "Nuove iscrizioni di imprese al Registro delle Imprese: una riga per territorio, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche.",
       "source_id": "camcom-marche",
       "tags": [
-        "imprese",
         "economia",
+        "imprese",
         "ateco",
         "iscrizioni",
         "camcom",
@@ -109,7 +111,7 @@
         "camcom_iscrizioni__mart_serie_italia_ateco"
       ],
       "last_run": {
-        "at": "2026-12-02T00:49:15.753128+00:00",
+        "at": "2026-12-15T20:18:43.789314+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -117,10 +119,11 @@
     {
       "slug": "camcom_stock_italia",
       "name": "Camcom Stock Italia",
+      "description": "Stock di imprese attive in Italia: una riga per territorio, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche.",
       "source_id": "camcom-marche",
       "tags": [
-        "imprese",
         "economia",
+        "imprese",
         "ateco",
         "demografia-impresa",
         "camcom"
@@ -162,7 +165,7 @@
         "camcom_stock_italia__mart_serie_territorio"
       ],
       "last_run": {
-        "at": "2026-12-02T00:49:19.223991+00:00",
+        "at": "2026-12-15T20:18:48.894927+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -170,10 +173,11 @@
     {
       "slug": "camcom_stock_italia_6cifre",
       "name": "Camcom Stock Italia 6Cifre",
+      "description": "Stock di imprese attive per provincia e settore ATECO a 6 cifre (snapshot 2026-09-30), con gerarchia divisione/classe/sottocategoria. Fonte camcom-marche.",
       "source_id": "camcom-marche",
       "tags": [
-        "imprese",
         "economia",
+        "imprese",
         "ateco",
         "ateco-6cifre",
         "camcom",
@@ -232,7 +236,7 @@
         "camcom_stock_italia_6cifre__mart_gerarchia"
       ],
       "last_run": {
-        "at": "2026-12-02T00:49:23.648010+00:00",
+        "at": "2026-12-15T20:19:52.584962+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -240,10 +244,11 @@
     {
       "slug": "camcom_stock_marche",
       "name": "Camcom Stock Marche",
+      "description": "Stock di imprese attive nelle Marche: una riga per comune, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche.",
       "source_id": "camcom-marche",
       "tags": [
-        "imprese",
         "economia",
+        "imprese",
         "ateco",
         "demografia-impresa",
         "camcom",
@@ -286,7 +291,7 @@
         "camcom_stock_marche__mart_serie_comune"
       ],
       "last_run": {
-        "at": "2026-12-02T00:49:28.339194+00:00",
+        "at": "2026-12-15T20:18:59.349907+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -294,10 +299,11 @@
     {
       "slug": "camcom_stock_marche_6cifre",
       "name": "Camcom Stock Marche 6Cifre",
+      "description": "Stock di imprese attive per comune delle Marche e settore ATECO a 6 cifre (snapshot 2026-09-30), con gerarchia divisione/classe/sottocategoria. Fonte camcom-marche.",
       "source_id": "camcom-marche",
       "tags": [
-        "imprese",
         "economia",
+        "imprese",
         "ateco",
         "ateco-6cifre",
         "camcom",
@@ -358,7 +364,7 @@
         "camcom_stock_marche_6cifre__mart_gerarchia"
       ],
       "last_run": {
-        "at": "2026-12-02T00:49:32.559488+00:00",
+        "at": "2026-12-15T20:19:04.278877+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -366,10 +372,11 @@
     {
       "slug": "camcom_variazione",
       "name": "Camcom Variazione",
+      "description": "Variazione tendenziale dello stock di imprese attive: una riga per territorio, settore ATECO e mese. Fino a marzo 2026 solo totale per territorio, da aprile 2026 per ATECO. Fonte camcom-marche.",
       "source_id": "camcom-marche",
       "tags": [
-        "imprese",
         "economia",
+        "imprese",
         "ateco",
         "demografia-impresa",
         "camcom",
@@ -411,7 +418,7 @@
         "camcom_variazione__mart_serie_italia_ateco"
       ],
       "last_run": {
-        "at": "2026-12-02T00:49:36.681596+00:00",
+        "at": "2026-12-15T20:19:08.821595+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -422,8 +429,8 @@
       "description": "Demografia d'impresa: bilancio mensile, composizione settoriale e specializzazione Marche vs Italia",
       "source_id": "dataciviclab_composite",
       "tags": [
-        "imprese",
         "economia",
+        "imprese",
         "ateco",
         "demografia-impresa",
         "compose",
@@ -480,7 +487,7 @@
         "demografia_imprese__mart_codici_anomali"
       ],
       "last_run": {
-        "at": "2026-12-02T00:49:37.930065+00:00",
+        "at": "2026-12-15T20:19:09.910565+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -492,147 +499,244 @@
       "dataset": "camcom_cancellazioni",
       "table": "mart_cancellazioni_provincia",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "territorio",
+        "ateco"
+      ]
     },
     {
       "slug": "camcom_cancellazioni__mart_serie_italia_ateco",
       "dataset": "camcom_cancellazioni",
       "table": "mart_serie_italia_ateco",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "ateco"
+      ]
     },
     {
       "slug": "camcom_iscrizioni__mart_iscrizioni_provincia",
       "dataset": "camcom_iscrizioni",
       "table": "mart_iscrizioni_provincia",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "territorio",
+        "ateco"
+      ]
     },
     {
       "slug": "camcom_iscrizioni__mart_serie_italia_ateco",
       "dataset": "camcom_iscrizioni",
       "table": "mart_serie_italia_ateco",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "ateco"
+      ]
     },
     {
       "slug": "camcom_stock_italia_6cifre__mart_6cifre_provincia",
       "dataset": "camcom_stock_italia_6cifre",
       "table": "mart_6cifre_provincia",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "provincia",
+        "settore"
+      ]
     },
     {
       "slug": "camcom_stock_italia_6cifre__mart_6cifre_regione",
       "dataset": "camcom_stock_italia_6cifre",
       "table": "mart_6cifre_regione",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "regione",
+        "settore"
+      ]
     },
     {
       "slug": "camcom_stock_italia_6cifre__mart_gerarchia",
       "dataset": "camcom_stock_italia_6cifre",
       "table": "mart_gerarchia",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "regione",
+        "provincia",
+        "settore",
+        "divisione",
+        "classe",
+        "sottocategoria"
+      ]
     },
     {
       "slug": "camcom_stock_italia__mart_provincia_ateco",
       "dataset": "camcom_stock_italia",
       "table": "mart_provincia_ateco",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "territorio",
+        "ateco"
+      ]
     },
     {
       "slug": "camcom_stock_italia__mart_serie_italia_ateco",
       "dataset": "camcom_stock_italia",
       "table": "mart_serie_italia_ateco",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "ateco"
+      ]
     },
     {
       "slug": "camcom_stock_italia__mart_serie_territorio",
       "dataset": "camcom_stock_italia",
       "table": "mart_serie_territorio",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "territorio",
+        "territorio_tipo"
+      ]
     },
     {
       "slug": "camcom_stock_marche_6cifre__mart_6cifre_comune",
       "dataset": "camcom_stock_marche_6cifre",
       "table": "mart_6cifre_comune",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "comune",
+        "provincia",
+        "settore"
+      ]
     },
     {
       "slug": "camcom_stock_marche_6cifre__mart_6cifre_provincia",
       "dataset": "camcom_stock_marche_6cifre",
       "table": "mart_6cifre_provincia",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "provincia",
+        "settore"
+      ]
     },
     {
       "slug": "camcom_stock_marche_6cifre__mart_gerarchia",
       "dataset": "camcom_stock_marche_6cifre",
       "table": "mart_gerarchia",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "provincia",
+        "comune",
+        "settore",
+        "divisione",
+        "classe",
+        "sottocategoria"
+      ]
     },
     {
       "slug": "camcom_stock_marche__mart_comune_ateco",
       "dataset": "camcom_stock_marche",
       "table": "mart_comune_ateco",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "territorio",
+        "ateco"
+      ]
     },
     {
       "slug": "camcom_stock_marche__mart_serie_comune",
       "dataset": "camcom_stock_marche",
       "table": "mart_serie_comune",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "territorio"
+      ]
     },
     {
       "slug": "camcom_variazione__mart_serie_italia_ateco",
       "dataset": "camcom_variazione",
       "table": "mart_serie_italia_ateco",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "ateco"
+      ]
     },
     {
       "slug": "camcom_variazione__mart_variazione_provincia",
       "dataset": "camcom_variazione",
       "table": "mart_variazione_provincia",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "territorio",
+        "ateco",
+        "data"
+      ]
     },
     {
       "slug": "demografia_imprese__mart_bilancio_mensile",
       "dataset": "demografia_imprese",
       "table": "mart_bilancio_mensile",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "ateco"
+      ]
     },
     {
       "slug": "demografia_imprese__mart_codici_anomali",
       "dataset": "demografia_imprese",
       "table": "mart_codici_anomali",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "ateco"
+      ]
     },
     {
       "slug": "demografia_imprese__mart_composizione_ateco",
       "dataset": "demografia_imprese",
       "table": "mart_composizione_ateco",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "territorio",
+        "territorio_tipo",
+        "ateco"
+      ]
     },
     {
       "slug": "demografia_imprese__mart_specializzazione",
       "dataset": "demografia_imprese",
       "table": "mart_specializzazione",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "data",
+        "ateco"
+      ]
     }
   ],
   "checks": [],
