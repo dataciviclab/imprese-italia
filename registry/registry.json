@@ -57,7 +57,7 @@
         "camcom_cancellazioni__mart_serie_italia_ateco"
       ],
       "last_run": {
-        "at": "2026-12-15T20:18:40.888525+00:00",
+        "at": "2026-12-15T22:35:44.385995+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -111,7 +111,7 @@
         "camcom_iscrizioni__mart_serie_italia_ateco"
       ],
       "last_run": {
-        "at": "2026-12-15T20:18:43.789314+00:00",
+        "at": "2026-12-15T22:35:47.155390+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -165,7 +165,7 @@
         "camcom_stock_italia__mart_serie_territorio"
       ],
       "last_run": {
-        "at": "2026-12-15T20:18:48.894927+00:00",
+        "at": "2026-12-15T22:35:50.026869+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -236,7 +236,7 @@
         "camcom_stock_italia_6cifre__mart_gerarchia"
       ],
       "last_run": {
-        "at": "2026-12-15T20:19:52.584962+00:00",
+        "at": "2026-12-15T22:35:53.371262+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -291,7 +291,7 @@
         "camcom_stock_marche__mart_serie_comune"
       ],
       "last_run": {
-        "at": "2026-12-15T20:18:59.349907+00:00",
+        "at": "2026-12-15T22:35:57.158113+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -364,7 +364,7 @@
         "camcom_stock_marche_6cifre__mart_gerarchia"
       ],
       "last_run": {
-        "at": "2026-12-15T20:19:04.278877+00:00",
+        "at": "2026-12-15T22:36:00.324041+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -418,7 +418,7 @@
         "camcom_variazione__mart_serie_italia_ateco"
       ],
       "last_run": {
-        "at": "2026-12-15T20:19:08.821595+00:00",
+        "at": "2026-12-15T22:36:03.337907+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -487,7 +487,7 @@
         "demografia_imprese__mart_codici_anomali"
       ],
       "last_run": {
-        "at": "2026-12-15T20:19:09.910565+00:00",
+        "at": "2026-12-15T22:36:04.613158+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
