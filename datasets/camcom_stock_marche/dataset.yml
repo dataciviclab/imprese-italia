@@ -4,8 +4,9 @@ schema_version: 1
 dataset:
   name: "camcom_stock_marche"
   source_id: "camcom-marche"
-  tags: [imprese, economia, ateco, demografia-impresa, camcom, marche, comunale]
+  tags: [economia, imprese, ateco, demografia-impresa, camcom, marche, comunale]
   category: economia
+  description: "Stock di imprese attive nelle Marche: una riga per comune, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche."
   years: [2026]
   time_coverage:
     start_year: 2025
@@ -16,6 +17,10 @@ raw:
   sources:
     - name: "download"
       type: "http_file"
+      client:
+        timeout: 60
+        retries: 2
+      freshness: probe
       args:
         url: "https://opendata.marche.camcom.it/data/Stock-Imprese-Attive-Marche.csv"
         filename: "raw_input.csv"
@@ -37,6 +42,10 @@ clean:
   validate:
     min_rows: 100
     not_null: [territorio, ateco, data, imprese]
+    # una riga = comune x settore ATECO x mese
+    primary_key: [territorio, ateco, data]
+    ranges:
+      imprese: {min: 0}
     promotion:
       warn_removed_columns: false
 
@@ -53,7 +62,9 @@ mart:
     table_rules:
       mart_comune_ateco:
         required_columns: [territorio, ateco, data, imprese]
+        primary_key: [territorio, ateco]
         min_rows: 100
       mart_serie_comune:
         required_columns: [data, territorio, imprese]
+        primary_key: [data, territorio]
         min_rows: 100

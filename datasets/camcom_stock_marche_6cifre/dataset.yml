@@ -4,8 +4,9 @@ schema_version: 1
 dataset:
   name: "camcom_stock_marche_6cifre"
   source_id: "camcom-marche"
-  tags: [imprese, economia, ateco, ateco-6cifre, camcom, micro, marche, comunale]
+  tags: [economia, imprese, ateco, ateco-6cifre, camcom, micro, marche, comunale]
   category: economia
+  description: "Stock di imprese attive per comune delle Marche e settore ATECO a 6 cifre (snapshot 2026-09-30), con gerarchia divisione/classe/sottocategoria. Fonte camcom-marche."
   years: [2026]
   time_coverage:
     start_year: 2026
@@ -16,6 +17,10 @@ raw:
   sources:
     - name: "download"
       type: "http_file"
+      client:
+        timeout: 120
+        retries: 2
+      freshness: probe
       args:
         # URL snapshot: aggiornare la data quando cambia il trimestre.
         url: "https://opendata.marche.camcom.it/data/2026-09-30-Stock-Imprese-Attive-Marche.csv"
@@ -34,10 +39,17 @@ clean:
     - provincia
     - comune
     - settore
+    - divisione
+    - classe
+    - sottocategoria
     - imprese
   validate:
     min_rows: 1000
-    not_null: [provincia, settore]
+    not_null: [provincia, comune, settore, divisione, classe, sottocategoria, imprese]
+    # una riga = gerarchia ATECO completa x comune
+    primary_key: [provincia, comune, settore, divisione, classe, sottocategoria]
+    ranges:
+      imprese: {min: 0}
 
 mart:
   tables:
@@ -55,10 +67,13 @@ mart:
     table_rules:
       mart_6cifre_provincia:
         required_columns: [provincia, settore, imprese]
+        primary_key: [provincia, settore]
         min_rows: 50
       mart_6cifre_comune:
         required_columns: [comune, settore, imprese]
+        primary_key: [comune, provincia, settore]
         min_rows: 100
       mart_gerarchia:
         required_columns: [provincia, comune, settore, divisione, classe, sottocategoria, imprese]
+        primary_key: [provincia, comune, settore, divisione, classe, sottocategoria]
         min_rows: 1000
