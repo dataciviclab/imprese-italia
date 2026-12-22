@@ -3,10 +3,10 @@ schema_version: 1
 
 dataset:
   name: "camcom_stock_marche"
-  source_id: "camcom-marche"
+  source_id: "camcom_marche"
   tags: [economia, imprese, ateco, demografia-impresa, camcom, marche, comunale]
   category: economia
-  description: "Stock di imprese attive nelle Marche: una riga per comune, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche."
+  description: "Stock di imprese attive nelle Marche: una riga per comune, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom_marche."
   years: [2026]
   time_coverage:
     start_year: 2025

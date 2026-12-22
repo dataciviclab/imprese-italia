@@ -11,8 +11,8 @@
     {
       "slug": "camcom_cancellazioni",
       "name": "Camcom Cancellazioni",
-      "description": "Cessazioni di imprese dal Registro delle Imprese: una riga per territorio, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche.",
-      "source_id": "camcom-marche",
+      "description": "Cessazioni di imprese dal Registro delle Imprese: una riga per territorio, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom_marche.",
+      "source_id": "camcom_marche",
       "tags": [
         "economia",
         "imprese",
@@ -65,8 +65,8 @@
     {
       "slug": "camcom_iscrizioni",
       "name": "Camcom Iscrizioni",
-      "description": "Nuove iscrizioni di imprese al Registro delle Imprese: una riga per territorio, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche.",
-      "source_id": "camcom-marche",
+      "description": "Nuove iscrizioni di imprese al Registro delle Imprese: una riga per territorio, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom_marche.",
+      "source_id": "camcom_marche",
       "tags": [
         "economia",
         "imprese",
@@ -119,8 +119,8 @@
     {
       "slug": "camcom_stock_italia",
       "name": "Camcom Stock Italia",
-      "description": "Stock di imprese attive in Italia: una riga per territorio, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche.",
-      "source_id": "camcom-marche",
+      "description": "Stock di imprese attive in Italia: una riga per territorio, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom_marche.",
+      "source_id": "camcom_marche",
       "tags": [
         "economia",
         "imprese",
@@ -173,8 +173,8 @@
     {
       "slug": "camcom_stock_italia_6cifre",
       "name": "Camcom Stock Italia 6Cifre",
-      "description": "Stock di imprese attive per provincia e settore ATECO a 6 cifre (snapshot 2026-09-30), con gerarchia divisione/classe/sottocategoria. Fonte camcom-marche.",
-      "source_id": "camcom-marche",
+      "description": "Stock di imprese attive per provincia e settore ATECO a 6 cifre (snapshot 2026-09-30), con gerarchia divisione/classe/sottocategoria. Fonte camcom_marche.",
+      "source_id": "camcom_marche",
       "tags": [
         "economia",
         "imprese",
@@ -244,8 +244,8 @@
     {
       "slug": "camcom_stock_marche",
       "name": "Camcom Stock Marche",
-      "description": "Stock di imprese attive nelle Marche: una riga per comune, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom-marche.",
-      "source_id": "camcom-marche",
+      "description": "Stock di imprese attive nelle Marche: una riga per comune, settore ATECO e mese (aprile 2025 - ottobre 2026). Fonte camcom_marche.",
+      "source_id": "camcom_marche",
       "tags": [
         "economia",
         "imprese",
@@ -299,8 +299,8 @@
     {
       "slug": "camcom_stock_marche_6cifre",
       "name": "Camcom Stock Marche 6Cifre",
-      "description": "Stock di imprese attive per comune delle Marche e settore ATECO a 6 cifre (snapshot 2026-09-30), con gerarchia divisione/classe/sottocategoria. Fonte camcom-marche.",
-      "source_id": "camcom-marche",
+      "description": "Stock di imprese attive per comune delle Marche e settore ATECO a 6 cifre (snapshot 2026-09-30), con gerarchia divisione/classe/sottocategoria. Fonte camcom_marche.",
+      "source_id": "camcom_marche",
       "tags": [
         "economia",
         "imprese",
@@ -372,8 +372,8 @@
     {
       "slug": "camcom_variazione",
       "name": "Camcom Variazione",
-      "description": "Variazione tendenziale dello stock di imprese attive: una riga per territorio, settore ATECO e mese. Fino a marzo 2026 solo totale per territorio, da aprile 2026 per ATECO. Fonte camcom-marche.",
-      "source_id": "camcom-marche",
+      "description": "Variazione tendenziale dello stock di imprese attive: una riga per territorio, settore ATECO e mese. Fino a marzo 2026 solo totale per territorio, da aprile 2026 per ATECO. Fonte camcom_marche.",
+      "source_id": "camcom_marche",
       "tags": [
         "economia",
         "imprese",
