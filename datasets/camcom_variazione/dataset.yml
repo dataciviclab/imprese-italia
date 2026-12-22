@@ -3,10 +3,10 @@ schema_version: 1
 
 dataset:
   name: "camcom_variazione"
-  source_id: "camcom-marche"
+  source_id: "camcom_marche"
   tags: [economia, imprese, ateco, demografia-impresa, camcom, variazione-yoy]
   category: economia
-  description: "Variazione tendenziale dello stock di imprese attive: una riga per territorio, settore ATECO e mese. Fino a marzo 2026 solo totale per territorio, da aprile 2026 per ATECO. Fonte camcom-marche."
+  description: "Variazione tendenziale dello stock di imprese attive: una riga per territorio, settore ATECO e mese. Fino a marzo 2026 solo totale per territorio, da aprile 2026 per ATECO. Fonte camcom_marche."
   years: [2026]
   time_coverage:
     start_year: 2025

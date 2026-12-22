@@ -3,10 +3,10 @@ schema_version: 1
 
 dataset:
   name: "camcom_stock_marche_6cifre"
-  source_id: "camcom-marche"
+  source_id: "camcom_marche"
   tags: [economia, imprese, ateco, ateco-6cifre, camcom, micro, marche, comunale]
   category: economia
-  description: "Stock di imprese attive per comune delle Marche e settore ATECO a 6 cifre (snapshot 2026-09-30), con gerarchia divisione/classe/sottocategoria. Fonte camcom-marche."
+  description: "Stock di imprese attive per comune delle Marche e settore ATECO a 6 cifre (snapshot 2026-09-30), con gerarchia divisione/classe/sottocategoria. Fonte camcom_marche."
   years: [2026]
   time_coverage:
     start_year: 2026
