@@ -16,9 +16,6 @@ from lab_connectors.duckdb.queries import (
 from lab_connectors.duckdb.queries import (
     load_mart_table as _load_mart_table,
 )
-from lab_connectors.duckdb.queries import (
-    query_clean as _query_clean,
-)
 from lab_connectors.formatters import fmt_num, fmt_pct
 from lab_connectors.registry import load_registry
 
@@ -111,12 +108,6 @@ def load_serie_comune() -> pd.DataFrame:
 @st.cache_data(ttl=3600, show_spinner=False)
 def load_variazione() -> pd.DataFrame:
     return load_mart("camcom_variazione", "mart_serie_italia_ateco")
-
-
-@st.cache_data(ttl=3600, show_spinner=False)
-def query(slug: str, sql: str, years: tuple[int, ...] = YEARS) -> pd.DataFrame:
-    """SQL sul clean layer di un dataset (cached 1h)."""
-    return _query_clean(slug, sql, list(years), prefix=PREFIX, local_root=LOCAL_ROOT)
 
 
 def latest_date(df: pd.DataFrame, col: str = "data"):
@@ -236,7 +227,6 @@ __all__ = [
     "load_specializzazione",
     "load_variazione",
     "province_latest",
-    "query",
     "regioni_latest",
     "specializzazione_top",
 ]
