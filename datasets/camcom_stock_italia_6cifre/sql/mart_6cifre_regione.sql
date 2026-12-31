@@ -3,8 +3,9 @@
 
 SELECT
     regione,
+    regione_key,
     settore,
     SUM(imprese) AS imprese
 FROM clean_input
-GROUP BY regione, settore
+GROUP BY regione, regione_key, settore
 ORDER BY regione, settore

@@ -61,10 +61,10 @@ mart:
   validate:
     table_rules:
       mart_comune_ateco:
-        required_columns: [territorio, ateco, data, imprese]
+        required_columns: [territorio, comune_key, ateco, data, imprese]
         primary_key: [territorio, ateco]
         min_rows: 100
       mart_serie_comune:
-        required_columns: [data, territorio, imprese]
+        required_columns: [data, territorio, comune_key, imprese]
         primary_key: [data, territorio]
         min_rows: 100

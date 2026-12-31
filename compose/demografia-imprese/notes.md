@@ -24,24 +24,29 @@ primo a rompersi: per questo i dataset a monte hanno `primary_key` e note.
 
 | Mart | Grano | Righe | `primary_key` |
 |---|---|---:|---|
-| `mart_bilancio_mensile` | mese × ATECO | 414 | `[data, ateco]` |
-| `mart_composizione_ateco` | mese × territorio × tipo × ATECO | 52.164 | `[data, territorio, territorio_tipo, ateco]` |
+| `mart_bilancio_mensile` | mese × ATECO | 460 | `[data, ateco]` |
+| `mart_composizione_ateco` | mese × territorio × tipo × ATECO | 57.960 | `[data, territorio, territorio_tipo, ateco]` |
 | `mart_specializzazione` | mese × ATECO (ultimo mese) | 23 | `[data, ateco]` |
-| `mart_codici_anomali` | mese × ATECO (codici speciali) | 24 | `[data, ateco]` |
+| `mart_codici_anomali` | mese × ATECO (ultimo mese) | 24 | `[data, ateco]` |
 
-Chiavi verificate sul run 2026-12-15: 0 duplicati su tutte le tabelle.
+Chiavi verificate sul run 2026-12-31: 0 duplicati su tutte le tabelle.
 
 ## Qualità e limiti
 
-- `mart_bilancio_mensile` esclude i mesi in cui la variazione non ha dettaglio
-  settoriale (prima di aprile 2026): il join con `variazione` è solo dal mese
-  in cui esiste `ateco != 'TOTAL'`.
+- `mart_bilancio_mensile` copre **20 mesi** (2025-04…2026-11) × 23 ATECO:
+  usa `stock_italia` + `iscrizioni` + `cancellazioni` (**non** `variazione`);
+  include 276 righe pre-aprile 2026 e non esclude nulla per il cambio di
+  struttura della variazione.
 - `mart_composizione_ateco` contiene territori a più livelli (Italia, regione,
   provincia): filtrare `territorio_tipo` prima di aggregare.
 - `mart_specializzazione` e `mart_codici_anomali` sono sull'ultimo mese
-  disponibile, non su tutta la serie.
+  disponibile (2026-11-30), non su tutta la serie.
+- `mart_codici_anomali` ha 24 righe: 19 codici standard + 4 speciali (X/V/U/P)
+  + `TOTAL`; `classe_ateco` distingue `standard`/`codice_speciale_raro`/`aggregato`.
 - La somma dei comuni Marche non è il totale Marche: il totale va preso da
   `camcom_stock_italia`.
+- Provenienza compose: `partial` (segue solo `camcom_stock_italia`; gli altri
+  4 clean sono input con sha ma senza parent).
 
 ## Deroghe
 

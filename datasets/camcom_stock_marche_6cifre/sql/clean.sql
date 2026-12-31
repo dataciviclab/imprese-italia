@@ -4,6 +4,10 @@
 SELECT
     normalize_string(Provincia) AS provincia,
     normalize_string(Comune) AS comune,
+    regexp_replace(
+        upper(regexp_replace(trim(Comune), '^[A-Za-z]{2}[0-9]{3}\s+', '')),
+        '\s+', ' ', 'g'
+    ) AS comune_key,
     normalize_string(Settore) AS settore,
     CAST(Divisione AS VARCHAR) AS divisione,
     CAST(Classe AS VARCHAR) AS classe,

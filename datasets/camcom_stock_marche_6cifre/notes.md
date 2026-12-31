@@ -13,11 +13,15 @@
 | | |
 |---|---|
 | Raw = clean | 34.172 righe × 7 colonne |
-| Colonne | provincia, comune, settore, divisione, classe, sottocategoria, imprese |
+| Colonne | provincia, comune, comune_key, settore, divisione, classe, sottocategoria, imprese |
 | Province | 5 (Marche) |
 | Comuni | 227 |
 | Settori | 21 |
 | Livelli ATECO | settore → divisione → classe → sottocategoria |
+
+`comune_key` = nome comune canonico (senza prefisso `AN001 `, uppercase):
+combacia 227/227 con `camcom_stock_marche.mart_serie_comune.comune_key` e
+`mart_comune_ateco.comune_key`.
 
 ## Grano e chiave
 
@@ -38,8 +42,8 @@
 | Tabella | Grano | Righe |
 |---|---|---:|
 | `mart_6cifre_provincia` | provincia × settore | 104 |
-| `mart_6cifre_comune` | comune × provincia × settore | 3.394 |
-| `mart_gerarchia` | gerarchia completa × comune | 34.172 |
+| `mart_6cifre_comune` | comune × provincia × settore (+ `comune_key`) | 3.394 |
+| `mart_gerarchia` | gerarchia completa × comune (+ `comune_key`) | 34.172 |
 
 ## Quirk e limiti
 

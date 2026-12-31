@@ -3,7 +3,9 @@
 
 SELECT
     regione,
+    regione_key,
     provincia,
+    provincia_key,
     settore,
     divisione,
     classe,

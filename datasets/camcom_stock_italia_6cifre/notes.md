@@ -14,11 +14,17 @@
 | | |
 |---|---|
 | Raw = clean | 113.206 righe × 7 colonne |
-| Colonne | regione, provincia, settore, divisione, classe, sottocategoria, imprese |
+| Colonne | regione, regione_key, provincia, provincia_key, settore, divisione, classe, sottocategoria, imprese |
 | Regioni | 20 |
 | Province | 108 |
 | Settori | 23 |
 | Livelli ATECO | settore → divisione → classe → sottocategoria |
+
+`regione_key` / `provincia_key` sono chiavi normalizzate per i join con le serie
+mensili (`camcom_stock_italia.mart_serie_territorio.territorio_key`): 20/20
+regioni, 105/105 province presenti nelle serie mensili. Restano solo 6cifre
+`BARLETTA-ANDRIA-TRANI`, `SUD SARDEGNA`, `TERRITORIO NON DEFINITO` (non presenti
+nelle serie mensili).
 
 Il file è già **long**: nessun `UNPIVOT`, una riga per gerarchia ATECO completa
 e provincia.
@@ -43,9 +49,9 @@ duplicati (il settore si ripete su più livelli della gerarchia).
 
 | Tabella | Grano | Righe |
 |---|---|---:|
-| `mart_6cifre_regione` | regione × settore | 435 |
-| `mart_6cifre_provincia` | provincia × settore | 2.270 |
-| `mart_gerarchia` | gerarchia completa × provincia | 113.206 |
+| `mart_6cifre_regione` | regione × settore (+ `regione_key`) | 435 |
+| `mart_6cifre_provincia` | provincia × settore (+ `provincia_key`) | 2.270 |
+| `mart_gerarchia` | gerarchia completa × provincia (+ key) | 113.206 |
 
 ## Quirk e limiti
 

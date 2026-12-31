@@ -3,6 +3,7 @@
 SELECT
     data,
     territorio,
+    comune_key,
     imprese
 FROM clean_input
 WHERE ateco = 'TOTAL'

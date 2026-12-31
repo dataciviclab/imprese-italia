@@ -5,7 +5,7 @@
 Sistema di intelligence sulla demografia d'impresa italiana: raccoglie dati dal Registro delle Imprese (Camera di Commercio delle Marche / InfoCamere) e li trasforma in indicatori su stock, flussi, variazioni e specializzazione territoriale.
 
 - **Copertura:** Italia nazionale + 227 comuni delle Marche
-- **Periodo:** Aprile 2025 – Agosto 2026 (mensile)
+- **Periodo:** Aprile 2025 – Novembre 2026 (20 mesi, mensile)
 - **Granolarità:** Province italiane (2 cifre ATECO) + Comuni Marche (6 cifre ATECO)
 - **Fonte:** [opendata.marche.camcom.it](https://opendata.marche.camcom.it) — CC-BY 4.0
 - **Dashboard:** [dcl-imprese.streamlit.app](https://dcl-imprese.streamlit.app/)
@@ -35,14 +35,14 @@ Il sistema copre il ciclo di vita completo delle imprese: nascita (iscrizioni), 
 
 | Dataset | Cosa | Righe | Copertura |
 |---------|------|-------|-----------|
-| `camcom_stock_italia` | Stock imprese per provincia × ATECO 2 + serie Italia/territori | 51K | Italia, mensile |
-| `camcom_stock_marche` | Stock imprese per comune × ATECO 2 + serie comuni | 92K | Marche, mensile |
-| `camcom_variazione` | Variazione % YoY per provincia × ATECO + serie Italia | 15K | Italia, mensile |
-| `camcom_iscrizioni` | Nuove iscrizioni al Registro + serie Italia | 51K | Italia, mensile |
-| `camcom_cancellazioni` | Cessazioni dal Registro + serie Italia | 51K | Italia, mensile |
-| `camcom_stock_italia_6cifre` | Stock per provincia × ATECO 6 cifre + gerarchia piena | 112K | Italia, snapshot |
+| `camcom_stock_italia` | Stock imprese per provincia × ATECO 2 + serie Italia/territori | 60K | Italia, mensile |
+| `camcom_stock_marche` | Stock imprese per comune × ATECO 2 + serie comuni | 109K | Marche, mensile |
+| `camcom_variazione` | Variazione % YoY per provincia × ATECO + serie Italia | 24K | Italia, mensile |
+| `camcom_iscrizioni` | Nuove iscrizioni al Registro + serie Italia | 60K | Italia, mensile |
+| `camcom_cancellazioni` | Cessazioni dal Registro + serie Italia | 60K | Italia, mensile |
+| `camcom_stock_italia_6cifre` | Stock per provincia × ATECO 6 cifre + gerarchia piena | 113K | Italia, snapshot |
 | `camcom_stock_marche_6cifre` | Stock per comune × ATECO 6 cifre + gerarchia piena | 34K | Marche, snapshot |
-| `demografia_imprese` (compose) | Bilancio mensile, composizione, specializzazione Marche, codici anomali | 49K | Italia + Marche |
+| `demografia_imprese` (compose) | Bilancio mensile, composizione, specializzazione Marche, codici anomali | 58K | Italia + Marche |
 
 ### Mart analitici (nuovi)
 

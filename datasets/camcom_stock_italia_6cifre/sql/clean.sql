@@ -3,7 +3,9 @@
 
 SELECT
     normalize_string(Regione) AS regione,
+    regexp_replace(upper(regexp_replace(trim(Regione), '-', ' ', 'g')), '\s+', ' ', 'g') AS regione_key,
     normalize_string(Provincia) AS provincia,
+    regexp_replace(upper(regexp_replace(trim(Provincia), '-', ' ', 'g')), '\s+', ' ', 'g') AS provincia_key,
     normalize_string(Settore) AS settore,
     CAST(Divisione AS VARCHAR) AS divisione,
     CAST(Classe AS VARCHAR) AS classe,

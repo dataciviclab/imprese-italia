@@ -70,10 +70,10 @@ mart:
         primary_key: [provincia, settore]
         min_rows: 50
       mart_6cifre_comune:
-        required_columns: [comune, settore, imprese]
+        required_columns: [comune, comune_key, settore, imprese]
         primary_key: [comune, provincia, settore]
         min_rows: 100
       mart_gerarchia:
-        required_columns: [provincia, comune, settore, divisione, classe, sottocategoria, imprese]
+        required_columns: [provincia, comune, comune_key, settore, divisione, classe, sottocategoria, imprese]
         primary_key: [provincia, comune, settore, divisione, classe, sottocategoria]
         min_rows: 1000

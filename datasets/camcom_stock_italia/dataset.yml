@@ -64,7 +64,7 @@ mart:
   validate:
     table_rules:
       mart_provincia_ateco:
-        required_columns: [territorio, ateco, data, imprese]
+        required_columns: [territorio, territorio_key, ateco, data, imprese]
         primary_key: [territorio, ateco]
         min_rows: 50
       mart_serie_italia_ateco:
@@ -72,6 +72,6 @@ mart:
         primary_key: [data, ateco]
         min_rows: 100
       mart_serie_territorio:
-        required_columns: [data, territorio, territorio_tipo, imprese]
+        required_columns: [data, territorio, territorio_key, territorio_tipo, imprese]
         primary_key: [data, territorio, territorio_tipo]
         min_rows: 100

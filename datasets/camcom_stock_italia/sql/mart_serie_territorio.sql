@@ -4,6 +4,7 @@
 SELECT
     data,
     territorio,
+    territorio_key,
     CASE
         WHEN territorio = 'ITALIA' THEN 'ITALIA'
         WHEN territorio = upper(territorio) THEN 'REGIONE'

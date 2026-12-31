@@ -4,6 +4,7 @@
 SELECT
     provincia,
     comune,
+    comune_key,
     settore,
     divisione,
     classe,
