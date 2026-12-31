@@ -11,13 +11,13 @@
   `freshness: probe`, quindi il download viene saltato se i validatori non
   cambiano.
 
-## Struttura raw (osservata il 2026-12-15)
+## Struttura raw (snapshot 2026-11-30)
 
 | | |
 |---|---|
 | Righe | 3.024 |
-| Colonne | 21 (Territorio, Settore Ateco 2025, 19 mesi) |
-| Mesi | 2025-04 … 2026-10 |
+| Colonne | 22 (Territorio, Settore Ateco 2025, 20 mesi) |
+| Mesi | 2025-04 … 2026-11 |
 | Territori distinti | 126 (ITALIA, regioni, province) |
 | Settori ATECO distinti | 24 (lettere A–U più `TOTAL`) |
 
@@ -31,30 +31,30 @@ mappato con `COLUMNS('^Settore Ateco.*')`.
 Una riga del clean = **territorio × settore ATECO × mese**.
 
 `clean.validate.primary_key = [territorio, ateco, data]` — verificata sul run
-2026-12-15: 57.456 righe, 57.456 chiavi distinte, 0 duplicati, 0 null.
+2026-12-31: 60.480 righe, 60.480 chiavi distinte, 0 duplicati, 0 null.
 
 La `data` è allineata a **fine mese** (`YYYY-MM` → ultimo giorno del mese), così
 è confrontabile con gli altri dataset camcom (stock, iscrizioni, variazioni).
 
-## Qualità (run 2026-12-15)
+## Qualità (snapshot 2026-11-30)
 
 | Metrica | Valore |
 |---|---|
-| Righe clean | 57.456 |
+| Righe clean | 60.480 |
 | Righe raw | 3.024 |
 | Null su chiave/metrica | 0 |
 | Valori negativi | 0 |
-| Valori `cessazioni = 0` | 18.028 (legittimi: nessuna cessazione in quel mese/settore) |
+| Valori `cessazioni = 0` | 18.907 (legittimi: nessuna cessazione in quel mese/settore) |
 
 `ranges: {cessazioni: {min: 0}}` protegge da segni invertiti o parse errati,
 ma lascia passare lo zero.
 
 ## Quirk e limiti noti
 
-- **`raw->clean` è -1800%**: non è un errore. Il clean è un `UNPIVOT` di 19
-  colonne mese: 3.024 righe raw → 57.456 righe long. Il messaggio del toolkit
+- **`raw->clean` è -1900%**: non è un errore. Il clean è un `UNPIVOT` di 20
+  colonne mese: 3.024 righe raw → 60.480 righe long. Il messaggio del toolkit
   assume una riduzione di righe e va letto come “crescita”, non come perdita.
-- **Warning `[scaffold] colonne raw non mappate`**: falso positivo. Le 20
+- **Warning `[scaffold] colonne raw non mappate`**: falso positivo. Le 21
   colonne segnalate sono i mesi e la colonna settore, consumate dinamicamente
   da `UNPIVOT`; non sono “perserse”.
 - **`TOTAL`**: la riga `ateco = 'TOTAL'` è un aggregato della fonte. Il mart

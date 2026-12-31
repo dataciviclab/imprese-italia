@@ -11,6 +11,7 @@ WITH latest AS (
 )
 SELECT
     l.territorio,
+    c.territorio_key,
     l.ateco,
     c.data,
     c.imprese

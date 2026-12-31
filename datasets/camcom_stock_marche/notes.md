@@ -10,24 +10,27 @@
 
 | | |
 |---|---|
-| Raw | 5.448 righe × 21 colonne |
-| Clean | 103.512 righe × 4 colonne |
-| Mesi | 2025-04 … 2026-10 (19) |
+| Raw | 5.448 righe × 22 colonne (Territorio, Settore, 20 mesi) |
+| Clean | 108.960 righe × 5 colonne (incluso `comune_key`) |
+| Mesi | 2025-04 … 2026-11 (20) |
 | Comuni | 227 |
 | Settori ATECO | 24 (A–U + `TOTAL`) |
 
 ## Grano e chiave
 
 Una riga = **comune × settore ATECO × mese**.
-`primary_key = [territorio, ateco, data]` — 103.512 chiavi distinte, 0 null.
+`primary_key = [territorio, ateco, data]` — 108.960 chiavi distinte, 0 null.
 Nel clean `territorio` contiene il **comune** (le Marche non hanno la riga
 nazionale in questo file).
 
-## Qualità (run 2026-12-15)
+`comune_key` (clean e mart) = nome comune canonico (senza prefisso `AN-01 `,
+uppercase): combacia 227/227 con `camcom_stock_marche_6cifre.mart_6cifre_comune.comune_key`.
+
+## Qualità (snapshot 2026-11-30)
 
 - 0 null, 0 negativi.
 - `imprese` min 0, max 8.044.
-- 34.651 zeri (33,5%): legittimi (nessuna impresa attiva in quel mese/comune/settore).
+- 36.476 zeri: legittimi (nessuna impresa attiva in quel mese/comune/settore).
 - `ranges: {imprese: {min: 0}}`.
 
 ## Mart
@@ -35,7 +38,7 @@ nazionale in questo file).
 | Tabella | Grano | Righe |
 |---|---|---:|
 | `mart_comune_ateco` | comune × ATECO (ultimo mese) | 5.448 |
-| `mart_serie_comune` | mese × comune | 4.313 |
+| `mart_serie_comune` | mese × comune | 4.540 |
 
 ## Quirk noti
 

@@ -22,6 +22,10 @@ typed AS (
 )
 SELECT
     normalize_string(territorio) AS territorio,
+    regexp_replace(
+        upper(regexp_replace(trim(territorio), '^[A-Za-z]{2}-[0-9]{2}\s+', '')),
+        '\s+', ' ', 'g'
+    ) AS comune_key,
     normalize_string(ateco) AS ateco,
     data,
     imprese

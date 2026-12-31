@@ -2,9 +2,10 @@
 
 SELECT
     comune,
+    comune_key,
     provincia,
     settore,
     SUM(imprese) AS imprese
 FROM clean_input
-GROUP BY comune, provincia, settore
+GROUP BY comune, comune_key, provincia, settore
 ORDER BY comune, provincia, settore

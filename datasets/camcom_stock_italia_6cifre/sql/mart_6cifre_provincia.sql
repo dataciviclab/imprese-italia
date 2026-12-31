@@ -2,8 +2,9 @@
 
 SELECT
     provincia,
+    provincia_key,
     settore,
     SUM(imprese) AS imprese
 FROM clean_input
-GROUP BY provincia, settore
+GROUP BY provincia, provincia_key, settore
 ORDER BY provincia, settore

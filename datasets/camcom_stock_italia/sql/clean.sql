@@ -22,6 +22,18 @@ typed AS (
 )
 SELECT
     normalize_string(territorio) AS territorio,
+    CASE
+        WHEN upper(trim(territorio)) = 'AOSTA' THEN 'VALLE D''AOSTA'
+        WHEN upper(trim(territorio)) = 'BOLZANO-BOZEN' THEN 'BOLZANO'
+        WHEN upper(trim(territorio)) = 'MONZA E BRIANZA' THEN 'MONZA E DELLA BRIANZA'
+        ELSE regexp_replace(
+            upper(regexp_replace(
+                regexp_replace(trim(territorio), '\s*\(NUTS[^)]*\)', '', 'i'),
+                '-', ' ', 'g'
+            )),
+            '\s+', ' ', 'g'
+        )
+    END AS territorio_key,
     normalize_string(ateco) AS ateco,
     data,
     imprese

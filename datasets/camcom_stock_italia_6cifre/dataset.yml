@@ -37,7 +37,9 @@ clean:
     header: true
   required_columns:
     - regione
+    - regione_key
     - provincia
+    - provincia_key
     - settore
     - divisione
     - classe
@@ -45,7 +47,7 @@ clean:
     - imprese
   validate:
     min_rows: 1000
-    not_null: [regione, provincia, settore, divisione, classe, sottocategoria, imprese]
+    not_null: [regione, regione_key, provincia, provincia_key, settore, divisione, classe, sottocategoria, imprese]
     # una riga = gerarchia ATECO completa x provincia
     primary_key: [regione, provincia, settore, divisione, classe, sottocategoria]
     ranges:
@@ -66,14 +68,14 @@ mart:
   validate:
     table_rules:
       mart_6cifre_regione:
-        required_columns: [regione, settore, imprese]
+        required_columns: [regione, regione_key, settore, imprese]
         primary_key: [regione, settore]
         min_rows: 100
       mart_6cifre_provincia:
-        required_columns: [provincia, settore, imprese]
+        required_columns: [provincia, provincia_key, settore, imprese]
         primary_key: [provincia, settore]
         min_rows: 100
       mart_gerarchia:
-        required_columns: [regione, provincia, settore, divisione, classe, sottocategoria, imprese]
+        required_columns: [regione, regione_key, provincia, provincia_key, settore, divisione, classe, sottocategoria, imprese]
         primary_key: [regione, provincia, settore, divisione, classe, sottocategoria]
         min_rows: 1000
