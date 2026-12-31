@@ -38,6 +38,7 @@ clean:
   required_columns:
     - provincia
     - comune
+    - comune_key
     - settore
     - divisione
     - classe
@@ -45,7 +46,7 @@ clean:
     - imprese
   validate:
     min_rows: 1000
-    not_null: [provincia, comune, settore, divisione, classe, sottocategoria, imprese]
+    not_null: [provincia, comune, comune_key, settore, divisione, classe, sottocategoria, imprese]
     # una riga = gerarchia ATECO completa x comune
     primary_key: [provincia, comune, settore, divisione, classe, sottocategoria]
     ranges:

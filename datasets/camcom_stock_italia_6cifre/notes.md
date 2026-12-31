@@ -13,8 +13,9 @@
 
 | | |
 |---|---|
-| Raw = clean | 113.206 righe × 7 colonne |
-| Colonne | regione, regione_key, provincia, provincia_key, settore, divisione, classe, sottocategoria, imprese |
+| Raw | 113.206 righe × 7 colonne |
+| Clean | 113.206 righe × 9 colonne (incluse `regione_key`, `provincia_key`) |
+| Colonne clean | regione, regione_key, provincia, provincia_key, settore, divisione, classe, sottocategoria, imprese |
 | Regioni | 20 |
 | Province | 108 |
 | Settori | 23 |

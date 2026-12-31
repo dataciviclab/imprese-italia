@@ -12,8 +12,9 @@
 
 | | |
 |---|---|
-| Raw = clean | 34.172 righe × 7 colonne |
-| Colonne | provincia, comune, comune_key, settore, divisione, classe, sottocategoria, imprese |
+| Raw | 34.172 righe × 7 colonne |
+| Clean | 34.172 righe × 8 colonne (incluso `comune_key`) |
+| Colonne clean | provincia, comune, comune_key, settore, divisione, classe, sottocategoria, imprese |
 | Province | 5 (Marche) |
 | Comuni | 227 |
 | Settori | 21 |

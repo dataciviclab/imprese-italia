@@ -43,7 +43,7 @@ La `data` è allineata a fine mese, come gli altri dataset camcom.
 
 ## Quirk noti
 
-- `raw->clean` è **-1800%**: è un `UNPIVOT` (3.024 → 57.456), non una perdita.
+- `raw->clean` è **-1900%**: è un `UNPIVOT` (3.024 → 60.480), non una perdita.
 - Il warning `[scaffold] colonne raw non mappate` è un falso positivo: le colonne
   mensili sono consumate dinamicamente dall'`UNPIVOT`.
 - `ateco = 'TOTAL'` è un aggregato della fonte; il mart serie lo esclude.

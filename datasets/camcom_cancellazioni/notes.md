@@ -11,7 +11,7 @@
   `freshness: probe`, quindi il download viene saltato se i validatori non
   cambiano.
 
-## Struttura raw (osservata il 2026-12-15)
+## Struttura raw (snapshot 2026-11-30)
 
 | | |
 |---|---|
@@ -51,10 +51,10 @@ ma lascia passare lo zero.
 
 ## Quirk e limiti noti
 
-- **`raw->clean` è -1800%**: non è un errore. Il clean è un `UNPIVOT` di 19
-  colonne mese: 3.024 righe raw → 57.456 righe long. Il messaggio del toolkit
+- **`raw->clean` è -1900%**: non è un errore. Il clean è un `UNPIVOT` di 20
+  colonne mese: 3.024 righe raw → 60.480 righe long. Il messaggio del toolkit
   assume una riduzione di righe e va letto come “crescita”, non come perdita.
-- **Warning `[scaffold] colonne raw non mappate`**: falso positivo. Le 20
+- **Warning `[scaffold] colonne raw non mappate`**: falso positivo. Le 21
   colonne segnalate sono i mesi e la colonna settore, consumate dinamicamente
   da `UNPIVOT`; non sono “perserse”.
 - **`TOTAL`**: la riga `ateco = 'TOTAL'` è un aggregato della fonte. Il mart
