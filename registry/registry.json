@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "imprese-italia",
   "source_repo": "dataciviclab/imprese-italia",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "gcs": {
     "clean": "year",
     "prefix": "imprese-italia/"
@@ -57,7 +57,7 @@
         "camcom_cancellazioni__mart_serie_italia_ateco"
       ],
       "last_run": {
-        "at": "2026-12-31T19:26:36.714032+00:00",
+        "at": "2027-01-01T14:16:24.296479+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -111,7 +111,7 @@
         "camcom_iscrizioni__mart_serie_italia_ateco"
       ],
       "last_run": {
-        "at": "2026-12-31T19:26:40.253419+00:00",
+        "at": "2027-01-01T14:16:28.402192+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -170,7 +170,7 @@
         "camcom_stock_italia__mart_serie_territorio"
       ],
       "last_run": {
-        "at": "2026-12-31T19:26:43.118101+00:00",
+        "at": "2027-01-01T14:16:32.701169+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -251,7 +251,7 @@
         "camcom_stock_italia_6cifre__mart_gerarchia"
       ],
       "last_run": {
-        "at": "2026-12-31T19:26:46.952552+00:00",
+        "at": "2027-01-01T14:16:36.977982+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -311,7 +311,7 @@
         "camcom_stock_marche__mart_serie_comune"
       ],
       "last_run": {
-        "at": "2026-12-31T19:26:51.488158+00:00",
+        "at": "2027-01-01T14:16:42.064484+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -389,7 +389,7 @@
         "camcom_stock_marche_6cifre__mart_gerarchia"
       ],
       "last_run": {
-        "at": "2026-12-31T19:26:54.779166+00:00",
+        "at": "2027-01-01T14:16:46.041075+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -443,7 +443,7 @@
         "camcom_variazione__mart_serie_italia_ateco"
       ],
       "last_run": {
-        "at": "2026-12-31T19:26:58.315305+00:00",
+        "at": "2027-01-01T14:16:50.074230+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -512,7 +512,7 @@
         "demografia_imprese__mart_codici_anomali"
       ],
       "last_run": {
-        "at": "2026-12-31T19:27:00.175516+00:00",
+        "at": "2027-01-01T14:16:51.975873+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
